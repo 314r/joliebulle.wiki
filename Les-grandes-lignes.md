@@ -1,9 +1,9 @@
-# État du projet
+## État du projet
 
 Le projet est actuellement dans une phase de développement lent.
 Voir cette discussion pour plus de détails concernant les difficultés rencontrées : [Portage vers Qt 5](https://github.com/314r/joliebulle/pull/117#issuecomment-230351476)
 
-# Contributions extérieures
+## Contributions extérieures
 
 Merci d'ouvrir un ticket en amont, afin de vous éviter une perte de temps. Merci de ne pas proposer de refactoring, de changement d'interface, d'ajouts massifs de code, de réintégration de fonctionnalités supprimées antérieurement, de nouvelles dépendances.
 L'objectif est d'améliorer modestement l'existant pour assurer son fonctionnement le plus longtemps possible, et toutes les contributions qui vont dans ce sens sont bienvenues:
