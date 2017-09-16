@@ -13,6 +13,15 @@ L'objectif est d'améliorer modestement l'existant pour assurer son fonctionneme
 - l'empaquetage sous Flatpack et/ou Snap et/ou AppImage
 
 
+## Reconstruction
+
+Parallèlement, j'essaye de renouveler le logiciel en migrant vers d'autres technologies. Les principales pistes pour le moment:
+
+- migrer la base de code pyQt vers Electron
+- migrer la base de code en js (Angular 1.x) vers Elm
+
+
+
 
 
 
