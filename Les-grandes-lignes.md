@@ -30,6 +30,8 @@ Gagner en souplesse pour favoriser des releases plus fréquentes serait une gran
 - Uploader tous les fichiers en ftp vers Tux Family
 - Ecrire un billet, regénérer le site et envoyer le tout vers l'hébergeur.
 
+Un scénario possible pour la migration : sur les bases technologiques actuelles, revenir à une version (qui ne sera pas publiée) hyper minimaliste, migrer sur Electron, et réimplémenter les fonctionnalités manquantes avec Elm.
+
 ## Mise à jour du site
 
 Le site doit et va être réécrit. Les objectifs:
