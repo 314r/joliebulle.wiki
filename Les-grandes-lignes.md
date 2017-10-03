@@ -34,6 +34,8 @@ Un scénario possible pour la migration : sur les bases technologiques actuelles
 
 ## Mise à jour du site
 
+#### Edit 03/10/17 : le nouveau site est en ligne depuis hier soir.
+
 Le site doit et va être réécrit. Les objectifs:
 - mise à jour du design
 - mise à jour du contenu
