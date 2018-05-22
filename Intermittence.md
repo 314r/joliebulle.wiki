@@ -1,0 +1,10 @@
+
+Je pense que c'est une propriété profondément inscrite dans le  projet actuel, et que j'ai envie de conserver à l'avenir.
+
+*Intermittence du développement*. Le projet avance par à-coups, au gré de mes disponibilités, de l'évolution de mes compétences, des besoins de changements au sein du logiciel. C'est un fonctionnement qu'il est possible de se permettre en tant qu'amateur et/ou développeur isolé. L'enthousiasme ou la nécessité deviennent les deux seules motivations pour ajouter ou modifier du code. C'est un cercle vertueux pour le logiciel et son développeur. Ne pas ajouter du code pour se donner bonne conscience ou justifier son salaire, ne pas alourdir le logiciel pour satisfaire une micro niche d'utilisateurs.
+
+*Intermittence des interventions humaines.* Le fonctionnement actuel du projet m'autorise des absences prolongées. Une fois le logiciel déployé, plus d'intervention nécessaire. Le site actuel nécessite une maintenance ultra-minimaliste, et dans tous les cas le logiciel continue de fonctionner chez ceux qui l'ont téléchargé. C'est un fardeau de moins pour moi, et une forme de sécurité pour l'utilisateur : il n'y aura pas de rupture brutale du service.
+
+*Intermittence de la connexion.* Je tiens à conserver un accès au logiciel hors-ligne. Une partie des applications en ligne se sont développées autour de la promesse implicite ou explicite d'une disponibilité universelle et de la possibilité d'une mobilité accrue. J'ai la conviction au contraire que la dépendance à une connexion et à une plateforme induit une forme de sédentarisation brutale. Sans développer trop loin mon argument, il est manifestement plus facile d'emporter partout avec soi un ultraportable que de trouver une connexion internet dans un recoin quelconque du monde (ou de la Creuse...). De façon plus anecdotique, quand des utilisateurs ou non-utilisateurs de joliebulle réclament une version web, la justification la plus fréquente (et de loin) est de pouvoir y accéder depuis le lieu de travail.
+
+**Conclusion :** je vais continuer de développer un logiciel de bureau, si possible multi-plateforme, et à mon rythme.
